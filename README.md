@@ -85,3 +85,34 @@ BENEFITS OF LANGCHAIN -
  4. Memory - LLM APIs calls are stateless(this is a problem), 4 types - ConversationBufferMemory, ConversationBufferWindowMemory, Summarizer-Based Memory, Custom Memory
  5. Indexes - connects your app to ext. knowledge, it has 4 parts - Doc loader, Text Spliter, vector store and retrievers   - LLM + External Knowledge sources
  6. Agents - reasoning capability, tools access
+
+
+Models - 2 types - LLMs and ChatModels im using langchain 1.5.2 version
+Now I am doing the setup for working with moddels from scratch - starting my work with openAI LLMs for whichi need API Keys   - creating a account platform.openai.com - and creating open API keys and did a basic API call to model 'gpt-5.2-pro-2025-12-11' with prompt #what is the captial of germany  -- also changed temperature value for different output{Temperature controls teh randomness of a language model#s output how creative and deterministic the responses are.} and also max_completion_tokens
+same with Anthropic claude and same with Google Gemini.
+
+Now I moved on to open source models
+downloadable, modified, fine-tuned and deployed without restrictions from a central provider. allow fulll control of customisation
+
+<img width="632" height="297" alt="image" src="https://github.com/user-attachments/assets/1d2897d4-f1da-4e3c-9446-a68e1aadcc10" />
+
+I have downloaded them from the huggingFace - Hugging Face is largest repository of open-source LLMs.
+
+ways to use open source models-
+1. using HF Inference API (Free tier)
+2. Running Locally
+
+
+
+after doing it, I have finished working with language Model and now moving on to Embedding Models
+now this the same techniique i called an embedding model and tested documents to change it to vectors and then i query and check what it gets based on the cosine_similarity score.
+
+
+
+NEXT COMPONENTS -
+PROMPTS 
+
+
+
+
+
