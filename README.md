@@ -109,8 +109,23 @@ now this the same techniique i called an embedding model and tested documents to
 
 
 
-NEXT COMPONENTS -
-PROMPTS 
+NEXT COMPONENTS -  Prompting
+
+PROMPTS are of 2 types - static and dynamic - dynamics helps to preserve a certain format for the response. In this we have pre written prompt with the place holders which will just fill the relevant keywords and the prompt structure remain same.
+for example - you give options to pick something and based on the choice the prompt will generate the answer so that user dont have to write anything. In this case everything will be handled by selection rather then typing manually.
+
+now we can just make this prompts as a template so that we have advantages 1. Default Validations 2. Reusable 3. Langchain Ecosystem(easy to chain)
+
+I made a file called prompt generator which takes the prompt and convert it into JSON format. so that we can just load the template straight into application. So if some other file needs same prompt, we can load this template.
+
+We designed a very simple chatbot for console and then added a list to store its all chat history, but now problem the message are not classified if its a user input or AI generated so have langchain classes 
+For this we have Messages - 1. system msg 2. Human msg 3. AI Msg
+
+Real Business use list of messages(Multi-turn-chatbot) static message and dynamic message in which the system msg and human msg are Dynamic for this we have to use a different class called "ChatPromptTemplate"
+
+
+
+
 
 
 
