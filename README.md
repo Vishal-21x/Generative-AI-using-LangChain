@@ -133,6 +133,10 @@ with_structured_output(Method) - as a parameter when we need output in certain w
 
 LANGCHAIN- to make pipeline so no complex code - we have implemented 4 types - sequential(simple and 2 LLM calls), parallel chains, conditional chains
 structure of parallel chain - detailed description about topic send to model 1 get notes and send again to model 2 get quiz parallelly then in the end send again to model and merge and display output.
+for conditional chains the case was we had feedback -- send it to model -- guess it sentiments and based on positive/negative sentiment do either this or that.
+
+
+Runnables -
 
 
 
