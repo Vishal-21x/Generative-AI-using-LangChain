@@ -124,6 +124,16 @@ For this we have Messages - 1. system msg 2. Human msg 3. AI Msg
 Real Business use list of messages(Multi-turn-chatbot) static message and dynamic message in which the system msg and human msg are Dynamic for this we have to use a different class called "ChatPromptTemplate"
 
 
+Next I studied about output parsers - typedict. pydantic, JSON for LLM models when they can provide structure in the output.
+Output parser for those LLMs which output is unstructured - types mainly - stroutputparser, Jsonoutputparser, Structuredoutputparser, pydanticoutput parser
+
+with_structured_output(Method) - as a parameter when we need output in certain way. types -json format and function calling(This is important because we need this for agent calling tools) 
+
+
+
+LANGCHAIN- to make pipeline so no complex code - we have implemented 4 types - sequential(simple and 2 LLM calls), parallel chains, conditional chains
+structure of parallel chain - detailed description about topic send to model 1 get notes and send again to model 2 get quiz parallelly then in the end send again to model and merge and display output.
+
 
 
 
